@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scorecards & QA setup | Qualia Docs</title>
+<meta name="description" content="How CallPulse scoring works: rubrics, 15 QA parameters, fatal criteria, defects, coaching.">
+<link rel="canonical" href="https://docs.qualiabits.com/callpulse-scorecards.html">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="topbar"><a class="logo" href="index.html">QUALIA <span>BITS</span></a><span class="tag">docs</span><a class="back" href="https://qualiabits.com/">qualiabits.com &rarr;</a></div>
+<nav class="sidebar" id="sidebar"></nav>
+<main>
+
+<div class="crumb">docs / callpulse</div>
+<h1>Scorecards &amp; QA setup</h1>
+<h2>How scoring works</h2>
+<p>Every call is scored against a rubric (a scorecard) that your team defines. CallPulse evaluates <strong>15 QA parameters</strong> per call, covering openings, compliance, objection handling, empathy, and fatal-error checks. Because the scorer is a model applying the same rubric every time, scoring is consistent across agents and campaigns, with zero sampling bias.</p>
+<h2>Creating a QA process</h2>
+<ol>
+<li>Open <code>app.qualiabits.com/callpulse</code> and choose <strong>New QA Process</strong>.</li>
+<li>Define the scorecard: the parameters that matter for this team or campaign, and how each is weighted. Parameters can be weighted toward outcomes, so the score reflects what your operation actually values.</li>
+<li>Mark <strong>fatal criteria</strong>: the non-negotiables (for example, a compliance line that must be said). A fatal hit flags the call regardless of the rest of the score.</li>
+<li>Set targets per parameter so dashboards can show actual vs target (for example, a compliance threshold of 98%).</li>
+</ol>
+<h2>Code-switched calls</h2>
+<p>CallPulse is built for Hinglish: calls where agents and customers move between Hindi and English mid-sentence are scored natively, not treated as two half-calls.</p>
+<h2>Defects and coaching</h2>
+<p>The Defects area groups quality failures by category, so coaching targets the pattern instead of the anecdote. Coaching moments and revenue-leakage patterns surface while calls are still fresh, not weeks later in a sample review.</p>
+<h2>CRM auto-update</h2>
+<p>After each call, CallPulse writes structured outcomes back to your CRM: lead status, intent, objections, and the agreed next step. This replaces agent-dependent manual updates and is what powers funnel and leakage reporting.</p>
+<div class="note">Weighted scoring and fatal criteria are configured with the Qualia team during onboarding so the rubric matches your compliance obligations.</div>
+<div class="foot">Qualia Bits product documentation. Product behavior described here reflects the public product pages on <a href="https://qualiabits.com/">qualiabits.com</a>. Questions: <a href="https://qualiabits.com/">book a meeting</a> with the team.</div>
+</main>
+<script src="nav.js"></script>
+</body></html>
